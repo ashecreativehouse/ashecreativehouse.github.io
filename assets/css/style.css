@@ -1,6 +1,6 @@
 /* ---------------------------------------------------------------
-   ASHÉ Creative House — one page, deep navy ground, copper accent.
-   Palette, typefaces and logo follow the ASHÉ brand guidelines.
+   ASHÉ Creative House — one page, deep navy ground, white type.
+   Monochrome: navy grounds, white text, navy and white tints only.
    No framework, no third-party requests.
    --------------------------------------------------------------- */
 
@@ -57,17 +57,17 @@
 :root {
   --bg: #0B141F;
   --navy: #0F1D2C;
-  --panel: rgba(233, 225, 212, 0.045);
-  --panel-2: rgba(233, 225, 212, 0.075);
-  --line: rgba(233, 225, 212, 0.13);
-  --line-soft: rgba(233, 225, 212, 0.07);
-  --text: #E9E1D4;
-  --body: #C4BCAE;
-  --muted: #968F82;
-  --copper: #935730;
-  --copper-lt: #C08A5E;
-  --sand: #D2C6B5;
-  --forest: #30433F;
+  --panel: rgba(255, 255, 255, 0.045);
+  --panel-2: rgba(255, 255, 255, 0.075);
+  --line: rgba(255, 255, 255, 0.15);
+  --line-soft: rgba(255, 255, 255, 0.08);
+  --text: #FFFFFF;
+  --body: rgba(255, 255, 255, 0.74);
+  --muted: rgba(255, 255, 255, 0.52);
+  --copper: rgba(255, 255, 255, 0.42);
+  --copper-lt: #FFFFFF;
+  --sand: rgba(255, 255, 255, 0.55);
+  --forest: rgba(255, 255, 255, 0.22);
   --shell: 1240px;
   --pad: clamp(20px, 5vw, 64px);
   --sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -116,7 +116,7 @@ a { color: inherit; }
   left: -9999px;
   top: 0;
   background: var(--copper-lt);
-  color: #10161C;
+  color: #0B141F;
   padding: 12px 18px;
   z-index: 100;
   font-size: 14px;
@@ -191,33 +191,34 @@ a { color: inherit; }
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #B77A4C, #935730 60%, #7A4626);
-  color: #F6EFE4;
-  box-shadow: 0 16px 36px -16px rgba(147, 87, 48, .8);
+  background: #FFFFFF;
+  color: #0B141F;
+  box-shadow: 0 16px 34px -18px rgba(0, 0, 0, .65);
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 22px 46px -18px rgba(192, 138, 94, .85);
+  background: #F2F5F8;
+  box-shadow: 0 22px 44px -18px rgba(0, 0, 0, .7);
 }
 
 .btn-ghost {
-  border: 1px solid rgba(233, 225, 212, 0.18);
-  background: rgba(233, 225, 212, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--text);
 }
 .btn-ghost:hover {
-  border-color: rgba(233, 225, 212, 0.36);
-  background: rgba(233, 225, 212, 0.09);
+  border-color: rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.09);
 }
 
 .btn-mini {
   padding: 9px 18px;
   font-size: 12.5px;
-  border: 1px solid rgba(233, 225, 212, 0.18);
-  background: rgba(233, 225, 212, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--text);
 }
-.btn-mini:hover { border-color: rgba(192, 138, 94, 0.65); color: var(--copper-lt); }
+.btn-mini:hover { border-color: rgba(255, 255, 255, 0.65); color: var(--copper-lt); }
 
 /* ---------- shared type ---------- */
 
@@ -263,7 +264,7 @@ a { color: inherit; }
 .link {
   color: var(--copper-lt);
   text-decoration: none;
-  border-bottom: 1px solid rgba(192, 138, 94, .4);
+  border-bottom: 1px solid rgba(255, 255, 255, .4);
   padding-bottom: 1px;
 }
 .link:hover { border-bottom-color: var(--copper-lt); }
@@ -288,8 +289,8 @@ a { color: inherit; }
   inset: -20% -10% auto -10%;
   height: 820px;
   background:
-    radial-gradient(600px 400px at 76% 22%, rgba(147, 87, 48, 0.26), transparent 72%),
-    radial-gradient(520px 360px at 16% 68%, rgba(48, 67, 63, 0.45), transparent 72%);
+    radial-gradient(620px 420px at 78% 20%, rgba(255, 255, 255, 0.055), transparent 72%),
+    radial-gradient(540px 380px at 14% 70%, rgba(255, 255, 255, 0.035), transparent 72%);
   pointer-events: none;
   z-index: 0;
 }
@@ -316,7 +317,7 @@ a { color: inherit; }
 
 .hero-title em {
   font-style: normal;
-  color: var(--copper-lt);
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .lede {
@@ -369,7 +370,7 @@ a { color: inherit; }
   margin: 0;
   border-radius: 20px;
   overflow: hidden;
-  border: 1px solid rgba(233, 225, 212, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   background: #131E29;
   box-shadow: 0 40px 80px -46px rgba(0, 0, 0, .9);
 }
@@ -511,8 +512,8 @@ a { color: inherit; }
 .card:hover,
 .card:focus-within {
   transform: translateY(-6px);
-  border-color: rgba(192, 138, 94, 0.45);
-  box-shadow: 0 34px 70px -34px rgba(147, 87, 48, 0.55);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 34px 70px -34px rgba(255, 255, 255, 0.55);
 }
 
 .card:hover .card-media img { transform: scale(1.04); }
@@ -542,7 +543,7 @@ a { color: inherit; }
   font-size: 10.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(192, 138, 94, 0.9);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .slider-arrow {
@@ -555,7 +556,7 @@ a { color: inherit; }
   place-items: center;
   padding: 0;
   border-radius: 50%;
-  border: 1px solid rgba(233, 225, 212, .2);
+  border: 1px solid rgba(255, 255, 255, .2);
   background: rgba(11, 20, 31, .8);
   color: var(--text);
   font-size: 22px;
@@ -582,7 +583,7 @@ a { color: inherit; }
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: rgba(233, 225, 212, .24);
+  background: rgba(255, 255, 255, .24);
   cursor: pointer;
   transition: width .3s cubic-bezier(.2, .75, .25, 1), background .3s ease;
 }
@@ -617,13 +618,13 @@ a { color: inherit; }
   padding: 26px 24px 28px;
   border: 1px solid var(--line);
   border-radius: 18px;
-  background: linear-gradient(180deg, rgba(233, 225, 212, 0.055), rgba(233, 225, 212, 0.02));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
   transition: border-color .3s ease, transform .3s ease;
 }
 
 .service:hover {
   transform: translateY(-4px);
-  border-color: rgba(192, 138, 94, 0.4);
+  border-color: rgba(255, 255, 255, 0.4);
 }
 
 /* seven services: centre the last card on the third column */
@@ -761,7 +762,7 @@ a { color: inherit; }
   height: clamp(64px, 7vw, 96px);
   border-radius: 12px;
   background: var(--chip);
-  border: 1px solid rgba(233, 225, 212, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .chip-name {
@@ -792,7 +793,7 @@ a { color: inherit; }
   width: 900px;
   height: 520px;
   transform: translateX(-50%);
-  background: radial-gradient(closest-side, rgba(147, 87, 48, 0.22), transparent 70%);
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.05), transparent 70%);
   pointer-events: none;
 }
 
