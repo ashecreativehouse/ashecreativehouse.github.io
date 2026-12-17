@@ -2,6 +2,18 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const targets = document.querySelectorAll('.hero-copy, .portrait, .strip, .section-head, .card, .service, .about-photo, .about-copy, .swatches, .contact-inner, .case-head, .case-hero, .case-block, .case-figure, .proof-stats li, .proof-clients, .case-next');
 
+  // Mobile menu: close on link tap or Escape.
+  document.querySelectorAll('.nav-panel a').forEach(a => {
+    a.addEventListener('click', () => {
+      const d = a.closest('details');
+      if (d) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('details.nav-toggle[open]').forEach(d => { d.open = false; });
+  });
+
   // Hero video: preload="none", so nothing is fetched unless motion is allowed.
   const video = document.getElementById('hero-video');
   if (video) {
