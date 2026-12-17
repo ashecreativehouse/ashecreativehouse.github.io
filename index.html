@@ -45,6 +45,7 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
+      <a href="#proof">Proof</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -73,7 +74,8 @@
       </div>
 
       <figure class="portrait">
-        <img src="assets/img/ceo-portrait.webp" width="1000" height="1250" alt="Shrouk, founder and CEO of ASHÉ Creative House" fetchpriority="high">
+        <video class="portrait-video" id="hero-video" width="1080" height="1350" muted loop playsinline preload="none" poster="assets/img/ceo-portrait.webp" aria-label="Shrouk, founder and CEO of ASHÉ Creative House"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+        <img class="portrait-still" src="assets/img/ceo-portrait.webp" width="1000" height="1250" alt="Shrouk, founder and CEO of ASHÉ Creative House" fetchpriority="high">
         <figcaption>
           <span class="portrait-name">Shrouk</span>
           <span class="portrait-role">Founder &amp; CEO</span>
@@ -103,7 +105,7 @@
         <button class="slider-arrow slider-prev" type="button" aria-label="Previous project" hidden>&#8249;</button>
         <ul class="cards" tabindex="0" role="region" aria-label="Selected work, one project per slide">
 
-          <li class="card">
+          <li class="card"><a class="card-link" href="case/ashe-creative-house.html">
             <span class="card-media">
               <img src="assets/img/work/lockup-navy.webp" width="900" height="900" alt="The ASHÉ wordmark in cream on deep navy" loading="eager" decoding="async">
             </span>
@@ -111,10 +113,11 @@
               <span class="card-name">ASHÉ Creative House</span>
               <span class="card-meta">Full brand identity: strategy, wordmark, palette, type system and guidelines.</span>
               <span class="card-tag">Identity · Brand system</span>
+              <span class="card-more">Read the case study <span aria-hidden="true">&#8594;</span></span>
             </span>
-          </li>
+          </a></li>
 
-          <li class="card">
+          <li class="card"><a class="card-link" href="case/arena-resort.html">
             <span class="card-media">
               <img src="assets/img/work/arena.webp" width="900" height="900" alt="Arena Resort event identity poster with a masked figure and the line Some events are attended, others are experienced" loading="lazy" decoding="async">
             </span>
@@ -122,10 +125,11 @@
               <span class="card-name">Arena Resort</span>
               <span class="card-meta">Event identity taken from the first idea to the printed and digital pieces.</span>
               <span class="card-tag">Event identity · Art direction</span>
+              <span class="card-more">Read the case study <span aria-hidden="true">&#8594;</span></span>
             </span>
-          </li>
+          </a></li>
 
-          <li class="card">
+          <li class="card"><a class="card-link" href="case/yass-coffee.html">
             <span class="card-media">
               <img src="assets/img/work/yass.webp" width="900" height="900" alt="YASS Coffee social media design with branded cups and the line Your daily dose of YASS" loading="lazy" decoding="async">
             </span>
@@ -133,10 +137,11 @@
               <span class="card-name">YASS Coffee</span>
               <span class="card-meta">Social media design that gives the brand one consistent personality.</span>
               <span class="card-tag">Social media · Content design</span>
+              <span class="card-more">Read the case study <span aria-hidden="true">&#8594;</span></span>
             </span>
-          </li>
+          </a></li>
 
-          <li class="card">
+          <li class="card"><a class="card-link" href="case/el-gouna.html">
             <span class="card-media">
               <img src="assets/img/work/production.webp" width="900" height="900" alt="Behind the scenes at an event produced by ASHÉ, lit in red" loading="lazy" decoding="async">
             </span>
@@ -144,11 +149,12 @@
               <span class="card-name">Event production, El Gouna</span>
               <span class="card-meta">Creative direction, production, marketing, content and execution on the ground.</span>
               <span class="card-tag">Production · Marketing</span>
+              <span class="card-more">Read the case study <span aria-hidden="true">&#8594;</span></span>
             </span>
-          </li>
+          </a></li>
 
 
-          <li class="card">
+          <li class="card"><a class="card-link" href="case/environments.html">
             <span class="card-media">
               <img src="assets/img/work/stage.webp" width="900" height="506" alt="ASHÉ Creative House stage and screen mockup" loading="lazy" decoding="async">
             </span>
@@ -156,8 +162,9 @@
               <span class="card-name">Environments</span>
               <span class="card-meta">The brand carried into stages, screens and the room itself.</span>
               <span class="card-tag">Environmental · Applications</span>
+              <span class="card-more">Read the case study <span aria-hidden="true">&#8594;</span></span>
             </span>
-          </li>
+          </a></li>
 
         </ul>
         <button class="slider-arrow slider-next" type="button" aria-label="Next project" hidden>&#8250;</button>
@@ -211,6 +218,36 @@
           <p>A founder’s own voice and presence, built with the same care as the brand.</p>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <section id="proof" class="proof" aria-labelledby="proof-title">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">Proof</p>
+        <h2 class="section-title" id="proof-title">The record so far.</h2>
+        <p class="section-sub">A young house with work already out in the world. Everything below is ASHÉ&#8217;s own published work.</p>
+      </div>
+
+      <ul class="proof-stats">
+        <li><span class="proof-num">2026</span><span class="proof-label">Founded in Egypt</span></li>
+        <li><span class="proof-num">7</span><span class="proof-label">Services, from strategy to production</span></li>
+        <li><span class="proof-num">5</span><span class="proof-label">Projects documented in this book</span></li>
+        <li><span class="proof-num">3</span><span class="proof-label">Sectors: hospitality, coffee, events</span></li>
+      </ul>
+
+      <div class="proof-clients">
+        <p class="proof-clients-label">Worked with</p>
+        <ul class="proof-names">
+          <li>Arena Resort</li>
+          <li>YASS Coffee</li>
+          <li>El Gouna event</li>
+          <li>Creation House</li>
+          <li>ASHÉ Creative House</li>
+        </ul>
+      </div>
+
+      <p class="proof-note">Client metrics, testimonials and logos appear here only with each client&#8217;s approval.</p>
     </div>
   </section>
 

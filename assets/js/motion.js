@@ -1,6 +1,18 @@
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const targets = document.querySelectorAll('.hero-copy, .portrait, .strip, .section-head, .card, .service, .about-photo, .about-copy, .swatches, .contact-inner');
+  const targets = document.querySelectorAll('.hero-copy, .portrait, .strip, .section-head, .card, .service, .about-photo, .about-copy, .swatches, .contact-inner, .case-head, .case-hero, .case-block, .case-figure, .proof-stats li, .proof-clients, .case-next');
+
+  // Hero video: preload="none", so nothing is fetched unless motion is allowed.
+  const video = document.getElementById('hero-video');
+  if (video) {
+    video.muted = true;
+    video.loop = true;
+    video.setAttribute('playsinline', '');
+    if (!reduce.matches) {
+      const p = video.play();
+      if (p && p.catch) p.catch(() => {});
+    }
+  }
 
   if (reduce.matches || !('IntersectionObserver' in window)) {
     targets.forEach(el => el.classList.add('reveal', 'is-in'));
